@@ -1,0 +1,33 @@
+schema: '2.0'
+stages:
+  elt:
+    cmd: python load_raw.py data/raw/orders_day1.csv && dbt build
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 402a595d801f5f1f5528ab2843abbe86.dir
+      size: 2346
+      nfiles: 3
+    - path: data_tests
+      hash: md5
+      md5: 05d7928f93835bbe39e984cf2d78ad6a.dir
+      size: 412
+      nfiles: 2
+    - path: dbt_project.yml
+      hash: md5
+      md5: 7785af9beb95ec225cdaa1cf00b2f230
+      size: 243
+    - path: load_raw.py
+      hash: md5
+      md5: 693354e728a0baa14b3ecdf755874e90
+      size: 773
+    - path: models
+      hash: md5
+      md5: 984c9b1b6d72e07c79534eb03061d40b.dir
+      size: 3092
+      nfiles: 8
+    outs:
+    - path: warehouse.duckdb
+      hash: md5
+      md5: 7f4545dace3381773a7801a56882ead8
+      size: 1323008
