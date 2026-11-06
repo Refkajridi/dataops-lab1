@@ -23,11 +23,11 @@ stages:
       size: 773
     - path: models
       hash: md5
-      md5: 984c9b1b6d72e07c79534eb03061d40b.dir
-      size: 3092
+      md5: 03d272ae4c94cce3e81b946219433014.dir
+      size: 3718
       nfiles: 8
     outs:
     - path: warehouse.duckdb
       hash: md5
-      md5: 7f4545dace3381773a7801a56882ead8
+      md5: 46d6b188c54c6cef9ea31670581f58ae
       size: 1323008
